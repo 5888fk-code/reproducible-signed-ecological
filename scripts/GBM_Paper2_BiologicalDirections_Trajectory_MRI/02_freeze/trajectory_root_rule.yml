@@ -1,0 +1,10 @@
+# trajectory_root_rule.yml (frozen before trajectory analysis)
+# Root/orientation rule per protocol section 11.4.
+trajectory_orientation: UNIDENTIFIED
+root_source: none
+rationale: "No independently established pathology label, treatment-time label, prespecified anatomical boundary or validated external biological anchor is available in the frozen discovery design. Only reversal-invariant quantities are reported."
+standardization_rule: "mechanism scores standardized across pooled discovery spots (mean 0, sd 1), frozen before trajectory analysis"
+score_space_knn_k: 12
+spatial_knn_k: 6
+allowed_language: ["trajectory-consistent ordering", "ecological progression axis", "partial order", "branching ecological organization", "succession-compatible architecture"]
+forbidden_language: ["proven temporal sequence", "causal time order"]

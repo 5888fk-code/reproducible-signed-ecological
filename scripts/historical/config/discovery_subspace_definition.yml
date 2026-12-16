@@ -1,0 +1,11 @@
+representation: corrected matched-estimand q99-supported core residual spatial subspace
+dimension: 8
+gene_space: 201
+external_dimension_selection_allowed: no
+external_rotation_matching_allowed: no
+external_factor_label_matching_allowed: no
+patient_unit: physical patient
+primary_endpoints:
+- frozen_subspace_variance_capture
+- projector_overlap_principal_angles
+- rotation_invariant_multivariate_spatial_coherence

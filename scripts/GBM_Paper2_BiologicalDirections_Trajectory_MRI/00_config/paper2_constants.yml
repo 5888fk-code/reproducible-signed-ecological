@@ -1,0 +1,20 @@
+# Paper 2 constants (frozen per protocol)
+d_primary: 8
+d_sensitivity: [7, 9]
+k_primary: 6
+k_sensitivity: [4, 8, 10]
+B_embedding_null: 1000
+B_patient_bootstrap: 1000
+B_spatial_null: 1000
+B_coupling_null: 1000
+B_trajectory_null: 1000
+B_validation_A_null: 1000
+B_validation_B_null: 1000
+patient_Moran_positive_frac_min: 0.70
+embedding_empirical_P_alpha: 0.01
+embedding_null_q: 0.99
+coupling_similarity_null_q: 0.95
+trajectory_null_q: 0.95
+validation_min_mechanisms: 3
+coverage_common_genes_min: 180
+moran_analytic: "discovery convention"

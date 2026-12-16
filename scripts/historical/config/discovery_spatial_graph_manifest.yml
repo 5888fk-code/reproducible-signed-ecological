@@ -1,0 +1,7 @@
+graph: kNN k=6, row-standardized spatial weights
+sensitivity_k:
+- 4.0
+- 8.0
+- 12.0
+moran: analytic randomization moments (discovery convention)
+coordinate_system: pxl_row / pxl_col (full resolution)

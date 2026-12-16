@@ -1,0 +1,21 @@
+# Paper 2 dataset roles (frozen per protocol section 4)
+discovery:
+  - GSE235672
+  - GSE237183
+  - GSE242352
+  - internal_discovery_deduplicated
+external_validation_A:
+  - GSE194329
+external_validation_B_primary:
+  - GSE318562_OCT
+external_validation_B_sensitivity:
+  - GSE318562_FFPE
+mri_bridge_secondary:
+  - TCGA_TCIA_existing_bulk_MRI
+rules:
+  - "Use only files that already exist locally in the project (paper1 data envelope)."
+  - "Do not redownload or substitute datasets."
+  - "Discovery excludes duplicate internal records of patients represented in GSE237183."
+  - "GSE194329 and GSE318562 are Paper 2 validation-only datasets."
+  - "GSE318562 FFPE is sensitivity only and unlocks after OCT primary validation is frozen."
+  - "MRI data are secondary and must not define biological directions or trajectory order."

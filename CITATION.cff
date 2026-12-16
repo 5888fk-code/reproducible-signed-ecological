@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using these scripts."
+title: "A reproducible signed ecological geometry across heterogeneous glioblastoma recurrence"
+type: software
+authors:
+  - family-names: Kang
+    given-names: Jin-Bing
+  - family-names: Zhuo
+    given-names: Zhi-Zheng
+  - family-names: Liu
+    given-names: Yaou
+repository-code: "https://github.com/5888fk-code/reproducible-signed-ecological"

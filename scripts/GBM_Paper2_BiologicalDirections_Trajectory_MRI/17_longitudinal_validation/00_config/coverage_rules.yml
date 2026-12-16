@@ -1,0 +1,6 @@
+primary_interpretable: 0.8
+sensitivity_only: 0.6
+not_interpretable_below: 0.6
+primary_gate_mechanisms: 4.0
+note: Coverage_j,D = sum_{g in G_j,D} |a_jg| / sum_{g in G_j} |a_jg| ; gates frozen
+  before any longitudinal expression value is inspected.

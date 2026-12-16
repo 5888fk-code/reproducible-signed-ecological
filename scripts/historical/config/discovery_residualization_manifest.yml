@@ -1,0 +1,4 @@
+formula: z_g(i) = alpha_g + beta_g * F0(i) + epsilon_g(i)  (linear OLS, per patient/section)
+f0: frozen shared-field F0 score (sum(v_g * z_g) / sum(|v_g|))
+no_extra_covariates: yes
+source: discovery 07E residualization (shared-field-adjusted residual expression)

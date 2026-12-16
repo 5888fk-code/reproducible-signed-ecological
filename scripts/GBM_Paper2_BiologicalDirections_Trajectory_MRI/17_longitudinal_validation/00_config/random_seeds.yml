@@ -1,0 +1,10 @@
+# Longitudinal validation random seeds (spec section 37)
+gse254145_signflip: 2026082501
+gse254145_bootstrap: 2026082502
+gse174554_validation: 2026082503
+gse339484_validation: 2026082504
+glass_validation: 2026082505
+snrna_pseudobulk: 2026082506
+geometry_label_perm: 2026082507
+coverage_sensitivity: 2026082508
+figure_jitter_only: 2026082509

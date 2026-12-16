@@ -1,0 +1,17 @@
+analysis	accession_or_record	input	source_url	access_notes
+Spatial discovery	GSE235672	Processed spatial transcriptomics	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235672	See source record
+Spatial discovery	GSE237183	Processed spatial transcriptomics	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237183	See source record
+Spatial discovery	GSE242352	Processed spatial transcriptomics	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242352	See source record
+Spatial discovery	GSE270355	Processed spatial transcriptomics	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270355	Use the two records specified in the article
+External spatial validation	GSE194329	Processed spatial transcriptomics	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194329	See source record
+External spatial validation	GSE318562	Processed spatial transcriptomics	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318562	See source record
+Longitudinal GEO	GSE254145	Published recurrence datasets	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254145	See source record
+Longitudinal GEO	GSE339484	Published recurrence datasets	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE339484	See source record
+Longitudinal GEO	GSE174554	Published recurrence datasets	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174554	See source record
+CARE	GSE274546	Processed 10x nuclear count matrices	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274546	The GEO archive contains processed RDS count matrices. CARE raw reads are separately administered via DUOS.
+GLASS project	syn17038081	Expression and clinical annotations	https://www.synapse.org/Synapse:syn17038081	Follow the file-level Synapse conditions.
+GLASS count matrix portal record	syn71730743	Same-named processed count matrix	https://www.synapse.org/Synapse:syn71730743	See GLASS_INPUT_PROVENANCE.tsv in the separate review archive for the archived Synapse download fingerprint. Repository version awaits provider confirmation.
+CARE sample linkage	care_wt_synapse_dna_snrna_id_linker.txt	Author-released source mapping	https://github.com/dravishays/GBM-CARE-WT/blob/383b0a320f0993a4529167cdb591dac63e103674/data/care_wt_synapse_dna_snrna_id_linker.txt	Pinned primary-source release. The combined study audit is handled under source terms.
+Cellular decomposition	E-MTAB-17183	GBM-Space processed reference	https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-17183	Source annotations in doi:10.1038/s41586-026-11234-8.
+Exploratory lineage analysis	25917628.v1	Mikolajewicz release	https://doi.org/10.6084/m9.figshare.25917628.v1	See source record.
+Artzi panel audit	22791462	Zenodo release	https://doi.org/10.5281/zenodo.22791462	See source record.

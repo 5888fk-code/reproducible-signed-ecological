@@ -1,0 +1,29 @@
+protocol: PROTOCOL.md
+care:
+  accession: GSE274546
+  source_annotation_commit: 383b0a320f0993a4529167cdb591dac63e103674
+  stage_selection: confirmed IDH-wildtype primary to first recurrence, 10x
+  raw_bridge_primary_set: no known overlap with Paper 2 GLASS cases
+  raw_bridge_sensitivity_set: all confirmed primary to first recurrence
+  overlap_key: author DNA-to-snRNA linker canonical GLASS case versus Paper 2 eligible case_barcode
+  min_barcode_match_rate: 0.95
+  min_nuclei_per_lineage_per_stage: 25
+  min_fraction_pairs_to_define_core_lineage: 0.80
+  min_core_lineages: 3
+  required_core_lineages: [malignant, myeloid]
+  min_fraction_author_qc_nuclei_per_stage_in_cores: 0.80
+  min_patient_pairs: 30
+  lineage_map: results/preflight/lineage_map.tsv
+frozen_scoring:
+  d: 8
+  direction_sha256: e9b1bd1a6f49348abd950c217908bd570ec46ac1a2a36e5e4494d8af8c457bd7
+  network_sha256: 32f822adaab48ce3adb5a6dc64280f606a973ab7651dfc45c7a146476cbb25e6
+  min_effective_l1_weight_per_program: 0.80
+  raw_bridge_calibration: 42 eligible no-known-GLASS-overlap primary samples, applied unchanged to both reported subsets
+raw_bridge:
+  endpoints: [signed_normalized_laplacian_Q, weighted_signed_edge_K]
+  null: original L4 within-patient program-label shuffle
+  null_replicates: 10000
+  bootstrap_replicates: 5000
+  bootstrap_unit: paired patient
+  seed: 20261110

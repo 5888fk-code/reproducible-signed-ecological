@@ -1,0 +1,11 @@
+standardization: within-section z-score
+residualization: linear OLS vs patient F0 score (per patient/section)
+graph: kNN k=6 row-normalized
+moran: analytic randomization moments
+f0_source: meta gene-correlation PC1 (all genes same sign)
+f1f2_source: varimax-rotated spectral factors on patient-meta correlation of F0-residualized
+  z
+seeds:
+  master: 2.0260821e+07
+  bootstrap: '20260821001'
+  'null': '20260821002'

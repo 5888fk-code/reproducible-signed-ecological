@@ -1,0 +1,4 @@
+F0_orientation: frozen as-is; loadings are all negative in discovery meta PC1 (eigen
+  sign arbitrary); projection uses the frozen v_g values directly without reorientation
+patient_score_orientation_rule: discovery oriented each patient score to meta-PC1
+  projection sign; frozen orientation is encoded by the sign of the frozen F0 loadings

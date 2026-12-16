@@ -1,0 +1,11 @@
+# Paper 2 random seeds (frozen before analysis, per protocol section 29)
+mechanism_embedding_null: 2026082401
+patient_bootstrap: 2026082402
+spatial_null: 2026082403
+coupling_null: 2026082404
+trajectory_null: 2026082405
+validation_A_null: 2026082406
+validation_B_null: 2026082407
+mri_fold_seed: 2026082408
+mri_macrostate_null: 2026082409
+mri_specificity_null: 2026082410
